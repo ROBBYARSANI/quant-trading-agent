@@ -1,10 +1,10 @@
 {
-  "cash": 100000.0,
-  "equity": 100000.0,
+  "cash": 81470.6110612163,
+  "equity": 99972.25,
   "day_start_equity": 100000.0,
-  "last_reset_date": "2026-12-04",
+  "last_reset_date": "2026-12-05",
   "created_at": "2026-11-26T00:00:00+00:00",
-  "updated_at": "2026-12-04T17:41:12.259978+00:00",
+  "updated_at": "2026-12-05T00:33:00.132357+00:00",
   "total_trades": 0,
   "winning_trades": 0,
   "losing_trades": 0

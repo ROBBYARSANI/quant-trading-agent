@@ -1,1 +1,13 @@
-{}
+{
+  "SOL-USD": {
+    "symbol": "SOL-USD",
+    "entry_price": 56.43,
+    "qty": 327.8688,
+    "stop_loss_price": 53.38,
+    "take_profit_price": 62.53,
+    "atr": 2.03,
+    "entry_timestamp": "2026-12-05T00:33:00.079602+00:00",
+    "max_hold_hours": 24,
+    "breakeven_triggered": false
+  }
+}
