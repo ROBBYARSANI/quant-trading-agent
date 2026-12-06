@@ -1,2 +1,3 @@
 timestamp,symbol,action,price,qty,gross_val,fee,net_pnl,net_pnl_pct,reason
 2026-12-05 00:33:00,SOL-USD,BUY,56.43,327.8688,18501.64,27.75,0.00,0.00%,SIGNAL_ENTRY
+2026-12-06 05:28:27,SOL-USD,SELL - TIME_BARRIER,58.86,327.8688,19298.36,28.95,740.02,4.31%,TIME_BARRIER
