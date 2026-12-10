@@ -1,8 +1,8 @@
 {
-  "last_attempt_timestamp": "2026-12-03T15:33:50.256843+00:00",
-  "last_accepted_timestamp": "2026-12-03T15:33:50.256843+00:00",
+  "last_attempt_timestamp": "2026-12-10T21:52:36.129230+00:00",
+  "last_accepted_timestamp": "2026-12-10T21:52:36.129230+00:00",
   "last_status": "ACCEPTED",
-  "total_closed_trades": 0,
+  "total_closed_trades": 1,
   "history": [
     {
       "timestamp": "2026-10-18T04:03:57.544639+00:00",
@@ -788,6 +788,72 @@
       },
       "last_attempt_timestamp": "2026-12-03T15:33:50.256843+00:00",
       "last_accepted_timestamp": "2026-12-03T15:33:50.256843+00:00"
+    },
+    {
+      "timestamp": "2026-12-10T21:52:35.037791+00:00",
+      "symbol": "BTC-USD",
+      "status": "ACCEPTED",
+      "reason": "ACCEPTED: Valid Out-of-Sample Performance (ROC: 0.5393 vs Old: 0.5420)",
+      "total_closed_trades": 1,
+      "metrics": {
+        "new_roc_auc": 0.5393,
+        "old_roc_auc": 0.542,
+        "new_precision": 0.4364,
+        "old_precision": 0.3966,
+        "confident_trade_signals": 165,
+        "confident_win_rate_pct": 43.64
+      },
+      "experience_replay": {
+        "trades_matched": 0,
+        "penalties_3x": 0,
+        "boosts_1_5x": 0
+      },
+      "last_attempt_timestamp": "2026-12-10T21:52:35.037791+00:00",
+      "last_accepted_timestamp": "2026-12-10T21:52:35.037791+00:00"
+    },
+    {
+      "timestamp": "2026-12-10T21:52:35.537411+00:00",
+      "symbol": "ETH-USD",
+      "status": "ACCEPTED",
+      "reason": "ACCEPTED: Valid Out-of-Sample Performance (ROC: 0.6379 vs Old: 0.6395)",
+      "total_closed_trades": 1,
+      "metrics": {
+        "new_roc_auc": 0.6379,
+        "old_roc_auc": 0.6395,
+        "new_precision": 0.4405,
+        "old_precision": 0.4241,
+        "confident_trade_signals": 479,
+        "confident_win_rate_pct": 44.05
+      },
+      "experience_replay": {
+        "trades_matched": 0,
+        "penalties_3x": 0,
+        "boosts_1_5x": 0
+      },
+      "last_attempt_timestamp": "2026-12-10T21:52:35.537411+00:00",
+      "last_accepted_timestamp": "2026-12-10T21:52:35.537411+00:00"
+    },
+    {
+      "timestamp": "2026-12-10T21:52:36.129230+00:00",
+      "symbol": "SOL-USD",
+      "status": "ACCEPTED",
+      "reason": "ACCEPTED: Valid Out-of-Sample Performance (ROC: 0.5898 vs Old: 0.5938)",
+      "total_closed_trades": 1,
+      "metrics": {
+        "new_roc_auc": 0.5898,
+        "old_roc_auc": 0.5938,
+        "new_precision": 0.3444,
+        "old_precision": 0.3514,
+        "confident_trade_signals": 151,
+        "confident_win_rate_pct": 34.44
+      },
+      "experience_replay": {
+        "trades_matched": 0,
+        "penalties_3x": 0,
+        "boosts_1_5x": 0
+      },
+      "last_attempt_timestamp": "2026-12-10T21:52:36.129230+00:00",
+      "last_accepted_timestamp": "2026-12-10T21:52:36.129230+00:00"
     }
   ]
 }
