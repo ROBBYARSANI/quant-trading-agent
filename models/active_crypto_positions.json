@@ -9,16 +9,5 @@
     "entry_timestamp": "2026-12-19T22:43:57.139660+00:00",
     "max_hold_hours": 24,
     "breakeven_triggered": false
-  },
-  "ETH-USD": {
-    "symbol": "ETH-USD",
-    "entry_price": 1566.09,
-    "qty": 31.4724,
-    "stop_loss_price": 1546.38,
-    "take_profit_price": 1605.5,
-    "atr": 13.14,
-    "entry_timestamp": "2026-12-20T01:39:21.423734+00:00",
-    "max_hold_hours": 24,
-    "breakeven_triggered": false
   }
 }
