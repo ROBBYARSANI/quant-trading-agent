@@ -1,13 +1,1 @@
-{
-  "ETH-USD": {
-    "symbol": "ETH-USD",
-    "entry_price": 1592.05,
-    "qty": 30.9326,
-    "stop_loss_price": 1579.2,
-    "take_profit_price": 1617.75,
-    "atr": 8.57,
-    "entry_timestamp": "2026-12-27T10:58:00.985414+00:00",
-    "max_hold_hours": 24,
-    "breakeven_triggered": false
-  }
-}
+{}
