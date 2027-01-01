@@ -2,9 +2,9 @@
   "cash": 97457.86841053778,
   "equity": 97457.87,
   "day_start_equity": 97457.87,
-  "last_reset_date": "2026-12-31",
+  "last_reset_date": "2027-01-01",
   "created_at": "2026-11-26T00:00:00+00:00",
-  "updated_at": "2026-12-31T19:26:26.520336+00:00",
+  "updated_at": "2027-01-01T01:08:42.494331+00:00",
   "total_trades": 4,
   "winning_trades": 1,
   "losing_trades": 3

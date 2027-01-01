@@ -1,31 +1,31 @@
 {
-  "timestamp": "2026-12-31T19:26:26.519020+00:00",
+  "timestamp": "2027-01-01T01:08:42.493354+00:00",
   "threshold": 0.42,
   "assets": {
     "BTC-USD": {
-      "price": 49171.38,
-      "win_prob": 0.2837,
+      "price": 49191.64,
+      "win_prob": 0.2872,
       "threshold": 0.42,
       "signal": "HOLD",
-      "sentiment_score": -0.28,
+      "sentiment_score": -0.18,
       "sentiment_label": "Negatif"
     },
     "ETH-USD": {
-      "price": 1581.32,
-      "win_prob": 0.1582,
+      "price": 1592.99,
+      "win_prob": 0.2719,
       "threshold": 0.42,
       "signal": "HOLD",
-      "sentiment_score": -0.2,
+      "sentiment_score": -0.25,
       "sentiment_label": "Negatif"
     },
     "SOL-USD": {
-      "price": 59.29,
-      "win_prob": 0.2638,
+      "price": 59.84,
+      "win_prob": 0.2444,
       "threshold": 0.42,
       "signal": "HOLD",
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.15,
       "sentiment_label": "Netral"
     }
   },
-  "updated_at": "2026-12-31T19:26:26.519035+00:00"
+  "updated_at": "2027-01-01T01:08:42.493374+00:00"
 }
